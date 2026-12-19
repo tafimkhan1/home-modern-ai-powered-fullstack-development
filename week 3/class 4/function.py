@@ -1,0 +1,1 @@
+print(f"class 4")
